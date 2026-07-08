@@ -1,0 +1,27 @@
+# 常见的不需要上传的文件
+node_modules/
+dist/
+build/
+.cache/
+coverage/
+lib-cov/
+logs/
+temp/
+*.log
+*.tgz
+.DS_Store
+Thumbs.db
+*.swp
+*~
+*.tmp
+*.temp
+.env
+.env.*
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 嵌套的 git 仓库
+skills/.git/
+slides/.git/
