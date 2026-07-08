@@ -455,20 +455,17 @@ transition: fade
    ```bash
    git clone https://github.com/antfu/skills.git
    ```
-
 2. **配置 meta.ts**
    ```ts
    export const submodules = {
      'your-project': 'https://github.com/your-org/your-repo',
    }
    ```
-
 3. **初始化并生成**
    ```bash
    pnpm install
    pnpm start init -y
    ```
-
 4. **让 AI 生成 skills**
    ```
    Generate skills for <project>
